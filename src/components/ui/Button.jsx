@@ -18,11 +18,11 @@ export default function Button({
 
   const variants = {
     primary:
-      'bg-gradient-to-r from-primary-600 to-teal-600 text-white shadow-lg shadow-primary-500/25 hover:shadow-xl hover:shadow-primary-500/30',
+      'bg-gradient-to-r from-orange-500 to-emerald-600 text-white shadow-lg shadow-orange-500/20 hover:shadow-xl hover:from-orange-600 hover:to-emerald-700',
     secondary:
-      'bg-white text-slate-700 border border-slate-200 hover:border-primary-300 hover:text-primary-700 shadow-sm',
-    ghost: 'text-slate-600 hover:text-primary-600 hover:bg-slate-50',
-    outline: 'border-2 border-primary-600 text-primary-600 hover:bg-primary-50',
+      'bg-white text-slate-700 border border-slate-200 hover:border-orange-200 hover:text-orange-600 shadow-sm',
+    ghost: 'text-slate-600 hover:text-orange-600 hover:bg-orange-50',
+    outline: 'border-2 border-orange-500 text-orange-600 hover:bg-orange-50',
     dark: 'bg-slate-900 text-white hover:bg-slate-800 shadow-md',
     'hero-secondary':
       'bg-white text-slate-800 border border-slate-200 hover:border-slate-300 shadow-sm',
@@ -64,9 +64,9 @@ export function FeatureCard({ icon, title, description, index = 0 }) {
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay: index * 0.05 }}
       whileHover={{ y: -4, transition: { duration: 0.2 } }}
-      className="group p-6 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-primary-100 transition-shadow duration-300"
+      className="group p-6 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-orange-100 hover:shadow-orange-500/5 transition-all duration-300"
     >
-      <div className="flex items-center justify-center w-12 h-12 mb-4 rounded-xl bg-gradient-to-br from-primary-50 to-teal-50 text-primary-600 group-hover:from-primary-100 group-hover:to-teal-100 transition-colors">
+      <div className="flex items-center justify-center w-12 h-12 mb-4 rounded-xl bg-gradient-to-br from-orange-50 to-emerald-50 text-orange-600 group-hover:from-orange-100 group-hover:to-emerald-100 transition-colors duration-300">
         <IconComponent className="w-6 h-6" />
       </div>
       <h3 className="text-lg font-semibold text-slate-900 mb-2">{title}</h3>

@@ -1,18 +1,35 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary-50: #f0f7ff;
-  --color-primary-100: #e0effe;
-  --color-primary-200: #bae0fd;
-  --color-primary-300: #7cc4fa;
-  --color-primary-400: #36a5f5;
-  --color-primary-500: #0c8ce9;
-  --color-primary-600: #0070c7;
-  --color-primary-700: #0159a1;
-  --color-teal-400: #2dd4bf;
-  --color-teal-500: #14b8a6;
-  --color-teal-600: #0d9488;
-  --color-teal-700: #0f766e;
+  /* Avani + Axten-inspired palette */
+  --color-navy-800: #1a2340;
+  --color-navy-900: #141b30;
+
+  --color-bronze-50: #faf6f0;
+  --color-bronze-100: #f0e6d6;
+  --color-bronze-200: #e0cdb0;
+  --color-bronze-300: #c9ab82;
+  --color-bronze-400: #b8926a;
+  --color-bronze-500: #a67c52;
+  --color-bronze-600: #8b6544;
+  --color-bronze-700: #6f4f36;
+  --color-bronze-800: #4a3424;
+  --color-bronze-900: #2b1b17;
+
+  --color-primary-50: #fff7ed;
+  --color-primary-100: #ffedd5;
+  --color-primary-200: #fed7aa;
+  --color-primary-300: #fdba74;
+  --color-primary-400: #fb923c;
+  --color-primary-500: #f97316;
+  --color-primary-600: #ea580c;
+  --color-primary-700: #c2410c;
+
+  --color-teal-400: #34d399;
+  --color-teal-500: #10b981;
+  --color-teal-600: #059669;
+  --color-teal-700: #047857;
+
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
 }
 
@@ -24,25 +41,63 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #fafbfc;
+  background-color: #f8f9fa;
 }
 
-/* Subtle grid background — Carepoint-style */
+/* Hero — clean grid like staff portal */
 .hero-grid-bg {
-  background-color: #f8fafc;
+  background-color: #ffffff;
   background-image:
-    linear-gradient(to bottom, rgba(240, 247, 255, 0.9) 0%, rgba(255, 255, 255, 0.4) 50%, #ffffff 100%),
+    radial-gradient(ellipse 70% 50% at 50% -10%, rgba(249, 115, 22, 0.06) 0%, transparent 60%),
+    linear-gradient(to bottom, #ffffff 0%, #f8f9fa 100%),
+    linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+/* Login section grid background */
+.login-grid-bg {
+  background-color: #ffffff;
+  background-image:
     linear-gradient(rgba(148, 163, 184, 0.07) 1px, transparent 1px),
     linear-gradient(90deg, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
-  background-size: 100% 100%, 48px 48px, 48px 48px;
+  background-size: 48px 48px;
 }
 
-/* Pill button base */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    #e2e8f0 20%,
+    #cbd5e1 50%,
+    #e2e8f0 80%,
+    transparent 100%
+  );
+}
+
 .btn-pill {
   border-radius: 9999px;
 }
 
-/* Custom scrollbar */
+@keyframes float-gentle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.float-gentle {
+  animation: float-gentle 6s ease-in-out infinite;
+}
+
+@keyframes logo-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(249, 115, 22, 0.15); }
+  50% { box-shadow: 0 0 32px rgba(249, 115, 22, 0.25); }
+}
+
+.logo-glow {
+  animation: logo-glow 3s ease-in-out infinite;
+}
+
 ::-webkit-scrollbar {
   width: 8px;
 }
@@ -58,4 +113,9 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
   background: #94a3b8;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary-500);
+  outline-offset: 2px;
 }

@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { Mail, Phone, MapPin, Send } from 'lucide-react'
+import { Mail, Phone, MapPin, Send, LayoutDashboard, ArrowRight } from 'lucide-react'
+import { motion } from 'framer-motion'
 import AnimatedSection from '../ui/AnimatedSection'
 import SectionHeader from '../ui/SectionHeader'
 import Button from '../ui/Button'
@@ -32,7 +33,7 @@ export default function Contact() {
         <SectionHeader
           badge="Contact Us"
           title="Get in Touch"
-          subtitle="Schedule a demo, request a personalized walkthrough, or talk to our team about your hospital's needs."
+          subtitle="Reach out for pricing, implementation timelines, or a personalized walkthrough of Avani HIMS."
         />
 
         <div className="grid lg:grid-cols-2 gap-12">
@@ -157,15 +158,25 @@ export default function Contact() {
               </div>
             </div>
 
-            <div className="p-6 bg-gradient-to-br from-primary-50 to-teal-50 rounded-2xl border border-primary-100">
-              <h3 className="text-lg font-semibold text-slate-900 mb-2">Book a Live Demo</h3>
+            <motion.div
+              whileHover={{ y: -4 }}
+              transition={{ duration: 0.3 }}
+              className="p-6 bg-gradient-to-br from-orange-50 to-emerald-50 rounded-2xl border border-orange-100"
+            >
+              <div className="flex items-center gap-3 mb-3">
+                <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-[#1a2340] text-white">
+                  <LayoutDashboard className="w-5 h-5" />
+                </div>
+                <h3 className="text-lg font-semibold text-slate-900">Explore the Dashboard</h3>
+              </div>
               <p className="text-sm text-slate-600 mb-4">
-                See HospitalOS in action in 45 minutes. Get a personalized walkthrough for your hospital.
+                Preview the admin console with module health, KPIs, bed occupancy, and inventory alerts — right on this page.
               </p>
-              <Button href="#contact" variant="primary">
-                Schedule a Demo
+              <Button href="#dashboard" variant="primary">
+                View Mock Dashboard
+                <ArrowRight className="w-4 h-4" />
               </Button>
-            </div>
+            </motion.div>
           </div>
         </div>
       </div>

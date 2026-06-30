@@ -4,6 +4,7 @@
 
 export const navLinks = [
   { label: 'Home', href: '#home' },
+  { label: 'Dashboard', href: '#dashboard' },
   { label: 'Features', href: '#features' },
   { label: 'Solutions', href: '#solutions' },
   { label: 'About', href: '#about' },
@@ -17,9 +18,9 @@ export const hero = {
   headlineAfter: ' Operations with One Unified Platform',
   subtitle:
     'Manage patients, staff, finances, and more with our comprehensive, GST-compliant Hospital Management System — from front desk to finance.',
-  primaryCta: 'Book a Live Demo',
-  secondaryCta: 'Watch a Demo',
-  primaryCtaNote: 'See HospitalOS in action in 45 minutes',
+  primaryCta: 'View Mock Dashboard',
+  secondaryCta: 'Explore Features',
+  primaryCtaNote: 'Interactive admin console preview — no signup required',
 }
 
 export const about = {
